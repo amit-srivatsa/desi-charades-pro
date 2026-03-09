@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { CardData, Player, Scores, GameState } from './types';
 import { DATABASE, INITIAL_SCORES } from './constants';
 import { StartScreen } from './components/StartScreen';
@@ -104,6 +105,8 @@ const App: React.FC = () => {
             onUndo={handleUndoScore}
         />
       )}
+
+      <Analytics />
     </div>
   );
 };
